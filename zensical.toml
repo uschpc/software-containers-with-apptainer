@@ -1,0 +1,64 @@
+[project]
+
+site_name = "Software Containers with Apptainer"
+site_description = "A tutorial for learning Apptainer"
+site_author = "University of Southern California / Center for Advanced Research Computing"
+site_url = "https://uschpc.github.io/software-containers-with-apptainer/"
+copyright = "University of Southern California / Center for Advanced Research Computing"
+
+nav = [
+  { "Home" = "index.md" },
+  { "0. Setup" = "00-setup.md" },
+  { "1. Introducing Apptainer" = "01-apptainer.md" },
+  { "2. Downloading prebuilt container images" = "02-downloading.md" },
+  { "3. Running containers" = "03-running.md" },
+  { "4. Building custom container images" = "04-building.md" },
+  { "5. Inspecting container images" = "05-inspecting.md" },
+]
+
+[project.theme]
+
+language = "en"
+
+features = [
+    "announce.dismiss",
+    "content.code.annotate",
+    "content.code.copy",
+    "content.code.select",
+    "content.footnote.tooltips",
+    "content.tabs.link",
+    "navigation.footer",
+    "navigation.indexes",
+    "navigation.instant",
+    "navigation.instant.prefetch",
+    "navigation.top",
+    "navigation.tracking",
+    "search.highlight"
+]
+
+[project.theme.icon]
+
+logo = "lucide/library"
+
+[[project.theme.palette]]
+
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+primary = "indigo"
+accent = "blue"
+
+[[project.theme.palette]]
+
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to light mode"
+primary = "indigo"
+accent = "blue"
+
+[[project.extra.social]]
+
+icon = "fontawesome/brands/github"
+link = "https://github.com/uschpc/software-containers-with-apptainer"
